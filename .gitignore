@@ -1,0 +1,19 @@
+# Unrelated presentation excluded from this repository
+Domain-Name-System-DNS.pptx
+
+# Jupyter & Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
