@@ -251,10 +251,7 @@ jupyter notebook crime_pattern_detection_dbscan_model.ipynb
 
 <div align="center">
 
-[![Back to Top](https://img.shields.io/badge/⬆%20Back%20to%20Top-0f172a?style=for-the-badge)](#)
-[![View Notebook](https://img.shields.io/badge/📓%20Open%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](crime_pattern_detection_dbscan_model.ipynb)
-[![View Presentation](https://img.shields.io/badge/📊%20Presentation%20PPTX-D24726?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)](Crime-Analysis-Using-DBSCAN.pptx)
-[![Watch Video](https://img.shields.io/badge/🎬%20Explainer%20MP4-38bdf8?style=for-the-badge)](assets/project-explainer.mp4)
+[![Back to Top](https://img.shields.io/badge/⬆%20Back%20to%20Top-0f172a?style=for-the-badge)](#top)
 
 <br/><br/>
 
