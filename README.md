@@ -24,7 +24,7 @@
 
 **Presented by:** [Anurag Tiwari](https://github.com/Anuragtiwari-agt) & **Wagish Vatsa** &nbsp;|&nbsp; **Presented to:** Prof. Vandana Bhattacharjee
 
-[Overview](#-introduction--problem-statement) • [Methodology](#-methodology) • [Animated Demo](#-live-hotspot-evolution) • [Visualizations](#-results--visualizations) • [Limitations](#-challenges--limitations) • [Quick Start](#-quick-start)
+[Overview](#-introduction--problem-statement) • [Methodology](#-methodology) • [Explainer Video](#-sample-project-explainer-video) • [Hotspot GIF](#-live-hotspot-evolution) • [Visualizations](#-results--visualizations) • [Quick Start](#-quick-start)
 
 </div>
 
@@ -96,6 +96,22 @@ DBSCAN groups closely packed crime locations into dense clusters and marks point
 - **Epsilon (`ε = 0.010`):** Maximum neighborhood radius (in standardized coordinate space) around a point.
 - **MinPts (`min_samples = 5`):** Minimum number of incidents required within `ε` to form a dense core region.
 - **Tech Stack:** `pandas`, `NumPy`, `scikit-learn` (`DBSCAN`, `StandardScaler`, `silhouette_score`), `matplotlib`, `seaborn`, and `joblib`.
+
+---
+
+## 🎬 Sample Project Explainer Video
+
+> A **61-second narrated walkthrough** covering the problem statement, live DBSCAN `ε`-neighborhood clustering simulation, dataset preprocessing (`45,822` → `40,636` rows), Silhouette evaluation (`0.95` / `0.90`), and future roadmap:
+
+<div align="center">
+  <a href="assets/project-explainer.mp4" title="Click to open the full 720p narrated MP4 explainer video">
+    <img src="assets/project-explainer.gif" alt="Crime Pattern Analysis Using DBSCAN — Project Explainer Video Preview" width="88%"/>
+  </a>
+  <br/><br/>
+  <a href="assets/project-explainer.mp4">
+    <img src="https://img.shields.io/badge/▶%20Watch%20Full%20Narrated%20Video%20(720p%20MP4)-f43f5e?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Full Narrated Video"/>
+  </a>
+</div>
 
 ---
 
@@ -191,6 +207,9 @@ From Slide 9 of the project presentation:
 Crime-Pattern-Analysis-DBSCAN/
 ├── assets/
 │   ├── hero-banner.svg                     # Animated SVG hero banner
+│   ├── footer-wave.svg                     # Animated SVG wave footer
+│   ├── project-explainer.mp4               # 720p narrated project explainer video
+│   ├── project-explainer.gif               # Animated inline walkthrough preview
 │   ├── dbscan-hotspots.gif                 # Animated spatial hotspot evolution
 │   ├── crime_type_distribution.png         # EDA: Crime type frequencies
 │   ├── outcome_type_distribution.png       # EDA: Investigation outcomes
@@ -231,5 +250,14 @@ jupyter notebook crime_pattern_detection_dbscan_model.ipynb
 ---
 
 <div align="center">
-  <sub>Built for <b>Data Mining Techniques</b> • City of London Police Crime Pattern Analysis</sub>
+
+[![Back to Top](https://img.shields.io/badge/⬆%20Back%20to%20Top-0f172a?style=for-the-badge)](#)
+[![View Notebook](https://img.shields.io/badge/📓%20Open%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](crime_pattern_detection_dbscan_model.ipynb)
+[![View Presentation](https://img.shields.io/badge/📊%20Presentation%20PPTX-D24726?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)](Crime-Analysis-Using-DBSCAN.pptx)
+[![Watch Video](https://img.shields.io/badge/🎬%20Explainer%20MP4-38bdf8?style=for-the-badge)](assets/project-explainer.mp4)
+
+<br/><br/>
+
+<img src="assets/footer-wave.svg" alt="Crime Pattern Analysis Using DBSCAN Animated Footer" width="100%"/>
+
 </div>

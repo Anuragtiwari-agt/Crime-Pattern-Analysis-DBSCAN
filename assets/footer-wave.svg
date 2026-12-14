@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="Crime Analysis Using DBSCAN Animated Footer">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#111834"/>
+      <stop offset="100%" stop-color="#0b132b"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="180" rx="16" ry="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="1200" height="180" fill="url(#footerBg)"/>
+
+    <!-- Animated Wave 1 -->
+    <path fill="url(#waveGrad1)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,120 C220,75 420,155 640,115 C860,75 1040,145 1200,110 L1200,180 L0,180 Z;
+                M0,110 C240,150 440,80 660,125 C880,165 1060,85 1200,120 L1200,180 L0,180 Z;
+                M0,120 C220,75 420,155 640,115 C860,75 1040,145 1200,110 L1200,180 L0,180 Z"/>
+    </path>
+
+    <!-- Animated Wave 2 -->
+    <path fill="url(#waveGrad2)">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M0,135 C260,100 480,160 720,128 C940,95 1080,150 1200,130 L1200,180 L0,180 Z;
+                M0,130 C220,165 460,100 700,140 C920,170 1080,105 1200,138 L1200,180 L0,180 Z;
+                M0,135 C260,100 480,160 720,128 C940,95 1080,150 1200,130 L1200,180 L0,180 Z"/>
+    </path>
+
+    <!-- Subtle Floating Cluster Nodes -->
+    <circle cx="140" cy="48" r="4" fill="#38bdf8" opacity="0.75">
+      <animate attributeName="cy" values="48;38;48" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="164" cy="62" r="3" fill="#818cf8" opacity="0.65">
+      <animate attributeName="cy" values="62;70;62" dur="4.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1045" cy="52" r="4" fill="#f43f5e" opacity="0.8">
+      <animate attributeName="cy" values="52;42;52" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1072" cy="66" r="3" fill="#fbbf24" opacity="0.7">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Center Typography -->
+    <text x="600" y="56" text-anchor="middle" fill="url(#textGrad)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="0.4">
+      Crime Pattern Analysis Using DBSCAN
+    </text>
+    <text x="600" y="84" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="600">
+      Data Mining Techniques  •  Anurag Tiwari &amp; Wagish Vatsa  •  Guided by Prof. Vandana Bhattacharjee
+    </text>
+    <text x="600" y="110" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5">
+      ⭐ Star this repository if you found the spatial hotspot analysis &amp; visualizations helpful!
+    </text>
+
+    <rect x="0.5" y="0.5" width="1199" height="179" rx="16" ry="16" fill="none" stroke="#1e293b" stroke-width="1"/>
+  </g>
+</svg>
